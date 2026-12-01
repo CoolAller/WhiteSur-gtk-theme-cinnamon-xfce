@@ -9904,7 +9904,6 @@ themeswitcher checkbutton.dark {
 window.background.csd > box.vertical > overlay-split-view > widget.background.end.osd > playlist > toolbarview.undershoot-bottom.undershoot-top > revealer.top-bar > windowhandle > box.vertical > box.vertical > headerbar {
   background-color: transparent;
   background-image: none;
-  box-shadow: none;
   border:none;
 } 
 
@@ -9912,29 +9911,25 @@ window.background.csd > box.vertical > overlay-split-view > widget.background.en
 window.background.csd > box.vertical > overlay-split-view > widget.background.end.osd > playlist > toolbarview.undershoot-bottom.undershoot-top > revealer.bottom-bar {
   background-color: transparent;
   background-image: none;
-  box-shadow: none;
   border:none;
 }
 
 /* Celluloid: bottom-layer background (Show Playlist menu) */
 window.background.csd > box.vertical > overlay-split-view > widget.background.end.osd {
-  background-color: rgba(255, 255, 255, 0.85);
+  background-color: rgba(251, 252, 253, 0.87);
   background-image: none;
-  box-shadow: none;
 }
 
 /* Celluloid: center-layer background (Show Playlist menu) */
 window.background.csd > box.vertical > overlay-split-view > widget.background.end.osd > playlist > toolbarview.undershoot-bottom.undershoot-top > scrolledwindow > viewport > list.navigation-sidebar {
   background-color: transparent;
   background-image: none;
-  box-shadow: none;
 }
 
 /* Celluloid: bottom-bar-icon background (Show Playlist menu) */
 window.background.csd > box.vertical > overlay-split-view > widget.background.end.osd > playlist > toolbarview.undershoot-bottom.undershoot-top > revealer.top-bar > windowhandle > box.vertical > box.vertical > headerbar > windowhandle > box > widget {
   background-color: transparent;
   background-image: none;
-  box-shadow: none;
 }
 
 /* Celluloid: top-bar-loupe-icon (Show Playlist menu) */
@@ -9942,6 +9937,28 @@ window.background.csd > box.vertical > overlay-split-view > widget.background.en
   -gtk-icon-style: symbolic;
   color: #535f79;
   background-image: none;
+}
+
+/* Celluloid: top-bar */
+window.background.csd.fullscreen > box.vertical > overlay-split-view > widget > celluloid-video-area > toolbarview > revealer.top-bar {
+  margin-left: 240px;
+  margin-right: 240px;
+}
+
+/* Celluloid: floating-header */
+window.background.csd.fullscreen > box.vertical > overlay-split-view > widget > celluloid-video-area > toolbarview > revealer.top-bar > windowhandle > box.vertical > box.horizontal > headerbar.floating-header {
+  background-color: rgba(251, 252, 253, 0.87);
+  border-radius: 10px;
+}
+
+/* Celluloid: bottom-bar (control-box) */
+window.background.csd.fullscreen > box.vertical > overlay-split-view > widget > celluloid-video-area > toolbarview > revealer.bottom-bar > windowhandle > box.vertical > widget > clamp > box.control-box.large.osd.toolbar.undocked.vertical {
+  background-color: rgba(251, 252, 253, 0.87);
+}
+
+/* Celluloid: bottom-bar */
+window.background.csd.fullscreen > box.vertical > overlay-split-view > widget > celluloid-video-area > toolbarview > revealer.bottom-bar {
+  background-color: transparent;
   box-shadow: none;
 }
 
