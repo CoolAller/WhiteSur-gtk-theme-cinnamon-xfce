@@ -540,10 +540,14 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
   border-color: rgba(71, 71, 84, 0.8);
 }
 
+.appmenu-system-box:last-child {
+  margin: 0 0 8px 0px;
+}
+
 .appmenu-system-button {
   color: #dadada;
   padding: 10px;
-  margin: 0 0 8px 0px;
+  margin: 0 5px;
   border-radius: 6px;
 }
 
