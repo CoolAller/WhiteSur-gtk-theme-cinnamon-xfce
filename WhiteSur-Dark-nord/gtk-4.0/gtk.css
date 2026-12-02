@@ -1424,31 +1424,32 @@ button.osd.image-button.remove-button {
   padding: 0;
 }
 
-button.osd {
-  color: #b2bbcd;
-  background-color: #556075;
-  min-height: 24px;
-  min-width: 18px;
-  padding: 0 8px;
+button.osd,
+button.osd:focus,
+button.image-button.osd,
+button.image-button.osd:focus,
+button.flat.osd,
+button.flat.osd:focus {
+  color: #c0c9db;
+  background-color: rgba(34, 39, 48, 0.8);
   border: 1px solid;
   border-color: rgba(0, 0, 0, 0.15);
   box-shadow: inset 0 1px rgba(255, 255, 255, 0.1), inset 0 -1px rgba(255, 255, 255, 0.02), 0 1px 1px 0 rgba(0, 0, 0, 0.03), 0 1px 2px 0 rgba(0, 0, 0, 0.01);
 }
 
-button.osd:hover {
+button.osd:hover,
+button.image-button.osd:hover,
+button.flat.osd:hover {
   color: #d9dce3;
-  background-color: #5b677e;
-}
-
-button.osd:focus:hover {
-  color: #f6f7f9;
-  background-color: #5b677e;
+  background-color: rgba(43, 48, 58, 0.7);
   box-shadow: inset 0 1px rgba(255, 255, 255, 0.1), 0 1px 1px 0 rgba(0, 0, 0, 0.03), 0 1px 2px 0 rgba(0, 0, 0, 0.01);
 }
 
-button.osd:focus {
+button.osd:focus:hover,
+button.image-button.osd:focus:hover,
+button.flat.osd:focus:hover {
   color: #f6f7f9;
-  background-color: #4d586d;
+  background-color: rgba(43, 48, 58, 0.7);
   box-shadow: inset 0 1px rgba(255, 255, 255, 0.1), 0 1px 1px 0 rgba(0, 0, 0, 0.03), 0 1px 2px 0 rgba(0, 0, 0, 0.01);
 }
 
@@ -1456,17 +1457,39 @@ button.osd.keyboard-activating,
 button.osd:focus:active,
 button.osd:focus:hover:active,
 button.osd:active,
-button.osd:focus:checked,
-button.osd:focus:hover:checked,
-button.osd:checked {
-  color: #ffffff;
-  background-color: #5271ad;
+button.image-button.osd:focus:active,
+button.image-button.osd:focus:hover:active,
+button.image-button.osd:active,
+button.flat.osd:focus:active,
+button.flat.osd:focus:hover:active,
+button.flat.osd:active {
+  color: #f6f7f9;
+  background-color: rgba(46, 56, 66, 0.7);
   box-shadow: none;
-  background-clip: padding-box;
   transition-duration: 200ms;
+box-shadow:
+  inset 0 1px rgba(255, 255, 255, 0.1),
+  0 1px 1px 0 rgba(0, 0, 0, 0.03),
+  0 1px 2px 0 rgba(0, 0, 0, 0.01);
 }
 
-button.osd:disabled {
+button.osd:focus:checked,
+button.osd:focus:hover:checked,
+button.osd:checked,
+button.image-button.osd:focus:checked,
+button.image-button.osd:focus:hover:checked,
+button.image-button.osd:checked,
+button.flat.osd:focus:checked,
+button.flat.osd:focus:hover:checked,
+button.flat.osd:checked {
+  color: #f6f7f9;
+  background-color: rgba(34, 39, 48, 0.8);
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.12), inset 0 -1px rgba(255, 255, 255, 0.04), 0 1px 2px rgba(0, 0, 0, 0.12);
+}
+
+button.osd:disabled,
+button.image-button.osd:disabled,
+button.flat.osd:disabled {
   color: rgba(217, 220, 227, 0.35);
   background-color: alpha(#556075,0.55);
   box-shadow: none;
@@ -3586,8 +3609,8 @@ popover > contents {
   color: #d9dce3;
   background-clip: padding-box;
   background-color: rgba(43, 48, 59, 0.96);
-  box-shadow: 0 3px 6px 0 rgba(0, 0, 0, 0.15), 0 0 0 1px rgba(0, 0, 0, 0.75);
-  border: 1px solid mix(white,rgba(43, 48, 59, 0.96),0.92);
+  box-shadow: none;
+  border: none;
 }
 
 popover, popover:backdrop {
@@ -9799,16 +9822,10 @@ window.background.csd > box.vertical > overlay-split-view > widget.background.en
   background-image: none;
 }
 
-/* Celluloid: top-bar */
-window.background.csd.fullscreen > box.vertical > overlay-split-view > widget > celluloid-video-area > toolbarview > revealer.top-bar {
-  margin-left: 240px;
-  margin-right: 240px;
-}
-
 /* Celluloid: floating-header */
 window.background.csd.fullscreen > box.vertical > overlay-split-view > widget > celluloid-video-area > toolbarview > revealer.top-bar > windowhandle > box.vertical > box.horizontal > headerbar.floating-header {
-  background-color: rgba(34, 39, 48, 0.87);
-  border-radius: 10px;
+  background-color: transparent;
+  border:none;
 }
 
 /* Celluloid: bottom-bar (control-box) */
