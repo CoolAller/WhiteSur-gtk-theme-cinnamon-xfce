@@ -462,7 +462,8 @@ popover.touch-selection > contents, popover.magnifier > arrow,
 popover.magnifier > contents, .osd {
   color: #dadada;
   border: none;
-  background-color: rgba(34, 39, 48, 0.96);
+  background-color: rgba(34, 39, 48, 0.87);
+  /*background-color: rgba(34, 39, 48, 0.96);*/
   background-clip: padding-box;
   border-radius: 6px;
 }
@@ -2587,7 +2588,8 @@ combobox .linked:not(.vertical) > entry + button.combo:active arrow, .linked:not
   padding: 6px;
   border: none;
   border-radius: 10px;
-  background-color: rgba(34, 39, 48, 0.96);
+  background-color: rgba(34, 39, 48, 0.87);
+  /*background-color: rgba(34, 39, 48, 0.96);*/
   box-shadow: 0 2px 3px 0 rgba(0, 0, 0, 0.2), 0 3px 5px 0 rgba(0, 0, 0, 0.15);
 }
 
@@ -9513,7 +9515,10 @@ toolbarview > .bottom-bar actionbar > revealer > box {
 
 toolbarview > .top-bar .toolbar,
 toolbarview > .bottom-bar .toolbar {
-  background-color: transparent;
+  box-shadow: inset 0 1px rgba(255, 255, 255, 0.12);
+  background-color: rgba(34, 39, 48, 0.87);
+  /*background-color: mix(black,#2b303b,0.95);*/
+  color: #d3d7df;
 }
 
 toolbarview > .top-bar .collapse-spacing,
@@ -9586,17 +9591,23 @@ toolbarview > .bottom-bar:backdrop > windowhandle {
   filter: none;
 }
 
-toolbarview > .bottom-bar {
-  padding: 0;
-  border-spacing: 0;
-  box-shadow: inset 0 1px rgba(255, 255, 255, 0.12);
-  background-color: mix(black,#2b303b,0.95);
-  color: #d3d7df;
+toolbarview > .bottom-bar,
+toolbarview > .bottom-bar:backdrop {
+  background-color: transparent;
 }
 
-toolbarview > .bottom-bar:backdrop {
-  background-color: #2b303b;
-  color: rgba(217, 220, 227, 0.35);
+toolbarview windowhandle .floating-header,
+toolbarview windowhandle headerbar {
+  background-color: transparent;
+  background-image: none;
+  border: none;
+}
+
+toolbarview windowhandle .horizontal.toolbar {
+  background-color: transparent;
+  background-image: none;
+  border: none;
+  box-shadow: none;
 }
 
 toolbarview > .top-bar.raised {
@@ -9779,66 +9790,12 @@ themeswitcher checkbutton.dark {
   background-color: #1e1e1e;
 }
 
-/********************************
- * Celluloid (GTK media player) *
- ********************************/
-
-/* Celluloid: top-bar background (Show Playlist menu) */
-window.background.csd > box.vertical > overlay-split-view > widget.background.end.osd > playlist > toolbarview.undershoot-bottom.undershoot-top > revealer.top-bar > windowhandle > box.vertical > box.vertical > headerbar {
-  background-color: transparent;
-  background-image: none;
-  border:none;
-} 
-
-/* Celluloid: bottom-bar background (Show Playlist menu) */
-window.background.csd > box.vertical > overlay-split-view > widget.background.end.osd > playlist > toolbarview.undershoot-bottom.undershoot-top > revealer.bottom-bar {
-  background-color: transparent;
-  background-image: none;
-  border:none;
-}
-
-/* Celluloid: bottom-layer background (Show Playlist menu) */
-window.background.csd > box.vertical > overlay-split-view > widget.background.end.osd {
-  background-color: rgba(34, 39, 48, 0.87);
-  background-image: none;
-}
-
-/* Celluloid: center-layer background (Show Playlist menu) */
-window.background.csd > box.vertical > overlay-split-view > widget.background.end.osd > playlist > toolbarview.undershoot-bottom.undershoot-top > scrolledwindow > viewport > list.navigation-sidebar {
-  background-color: transparent;
-  background-image: none;
-}
-
-/* Celluloid: bottom-bar-icon background (Show Playlist menu) */
-window.background.csd > box.vertical > overlay-split-view > widget.background.end.osd > playlist > toolbarview.undershoot-bottom.undershoot-top > revealer.top-bar > windowhandle > box.vertical > box.vertical > headerbar > windowhandle > box > widget {
-  background-color: transparent;
-  background-image: none;
-}
-
-/* Celluloid: top-bar-loupe-icon (Show Playlist menu) */
+/* Fix for Celluloid 0.28-2 (GTK media player): GUI bug with the loupe icon in the top bar (Show Playlist menu). */
 window.background.csd > box.vertical > overlay-split-view > widget.background.end.osd > playlist > toolbarview.undershoot-bottom.undershoot-top > revealer.top-bar > windowhandle > box.vertical > box.vertical > headerbar > windowhandle > box > widget > box.end.horizontal > button.image-button.toggle > image {
   -gtk-icon-style: symbolic;
   color: #d9dce3;
   background-image: none;
 }
-
-/* Celluloid: floating-header */
-window.background.csd.fullscreen > box.vertical > overlay-split-view > widget > celluloid-video-area > toolbarview > revealer.top-bar > windowhandle > box.vertical > box.horizontal > headerbar.floating-header {
-  background-color: transparent;
-  border:none;
-}
-
-/* Celluloid: bottom-bar (control-box) */
-window.background.csd.fullscreen > box.vertical > overlay-split-view > widget > celluloid-video-area > toolbarview > revealer.bottom-bar > windowhandle > box.vertical > widget > clamp > box.control-box.large.osd.toolbar.undocked.vertical {
-  background-color: rgba(34, 39, 48, 0.87);
-}
-
-/* Celluloid: bottom-bar */
-window.background.csd.fullscreen > box.vertical > overlay-split-view > widget > celluloid-video-area > toolbarview > revealer.bottom-bar {
-  background-color: transparent;
-  box-shadow: none;
-}
-
 
 @define-color theme_bg_color #2b303b;
 @define-color theme_fg_color #d9dce3;

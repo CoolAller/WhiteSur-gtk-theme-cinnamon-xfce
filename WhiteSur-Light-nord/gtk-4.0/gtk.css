@@ -462,7 +462,8 @@ popover.touch-selection > contents, popover.magnifier > arrow,
 popover.magnifier > contents, .osd {
   color: #2b303b;
   border: none;
-  background-color: rgba(255, 255, 255, 0.93);
+  background-color: rgba(251, 252, 253, 0.87);
+  /*background-color: rgba(255, 255, 255, 0.93);*/
   background-clip: padding-box;
   border-radius: 6px;
 }
@@ -1469,7 +1470,7 @@ button.flat.osd:focus:active,
 button.flat.osd:focus:hover:active,
 button.flat.osd:active {
   color: #383f4d;
-  background-color: rgba(251, 252, 253, 0.95);
+  background-color: rgba(251, 252, 253, 0.9);
   border-color: rgba(0, 0, 0, 0.08);
   box-shadow: none;
   background-clip: border-box;
@@ -2661,7 +2662,8 @@ combobox .linked:not(.vertical) > entry + button.combo:active arrow, .linked:not
   padding: 6px;
   border: none;
   border-radius: 10px;
-  background-color: rgba(255, 255, 255, 0.93);
+  background-color: rgba(251, 252, 253, 0.87);
+  /*background-color: rgba(255, 255, 255, 0.93);*/
   box-shadow: 0 2px 3px 0 rgba(0, 0, 0, 0.2), 0 3px 5px 0 rgba(0, 0, 0, 0.15);
 }
 
@@ -9657,7 +9659,10 @@ toolbarview > .bottom-bar actionbar > revealer > box {
 
 toolbarview > .top-bar .toolbar,
 toolbarview > .bottom-bar .toolbar {
-  background-color: transparent;
+  box-shadow: inset 0 1px rgba(0, 0, 0, 0.12);
+  background-color: rgba(251, 252, 253, 0.87);
+  /*background-color: mix(black,#f3f4f6,0.95);*/
+  color: #2b303b;
 }
 
 toolbarview > .top-bar .collapse-spacing,
@@ -9730,17 +9735,23 @@ toolbarview > .bottom-bar:backdrop > windowhandle {
   filter: none;
 }
 
-toolbarview > .bottom-bar {
-  padding: 0;
-  border-spacing: 0;
-  box-shadow: inset 0 1px rgba(0, 0, 0, 0.12);
-  background-color: mix(black,#f3f4f6,0.95);
-  color: #2b303b;
+toolbarview > .bottom-bar,
+toolbarview > .bottom-bar:backdrop {
+  background-color: transparent;
 }
 
-toolbarview > .bottom-bar:backdrop {
-  background-color: #f3f4f6;
-  color: rgba(30, 34, 42, 0.45);
+toolbarview windowhandle .floating-header,
+toolbarview windowhandle headerbar {
+  background-color: transparent;
+  background-image: none;
+  border: none;
+}
+
+toolbarview windowhandle .horizontal.toolbar {
+  background-color: transparent;
+  background-image: none;
+  border: none;
+  box-shadow: none;
 }
 
 toolbarview > .top-bar.raised {
@@ -9921,66 +9932,6 @@ themeswitcher checkbutton.light {
 themeswitcher checkbutton.dark {
   color: white;
   background-color: #1e1e1e;
-}
-
-/********************************
- * Celluloid (GTK media player) *
- ********************************/
-
-/* Celluloid: top-bar background (Show Playlist menu) */
-window.background.csd > box.vertical > overlay-split-view > widget.background.end.osd > playlist > toolbarview.undershoot-bottom.undershoot-top > revealer.top-bar > windowhandle > box.vertical > box.vertical > headerbar {
-  background-color: transparent;
-  background-image: none;
-  border:none;
-} 
-
-/* Celluloid: bottom-bar background (Show Playlist menu) */
-window.background.csd > box.vertical > overlay-split-view > widget.background.end.osd > playlist > toolbarview.undershoot-bottom.undershoot-top > revealer.bottom-bar {
-  background-color: transparent;
-  background-image: none;
-  border:none;
-}
-
-/* Celluloid: bottom-layer background (Show Playlist menu) */
-window.background.csd > box.vertical > overlay-split-view > widget.background.end.osd {
-  background-color: rgba(251, 252, 253, 0.87);
-  background-image: none;
-}
-
-/* Celluloid: center-layer background (Show Playlist menu) */
-window.background.csd > box.vertical > overlay-split-view > widget.background.end.osd > playlist > toolbarview.undershoot-bottom.undershoot-top > scrolledwindow > viewport > list.navigation-sidebar {
-  background-color: transparent;
-  background-image: none;
-}
-
-/* Celluloid: bottom-bar-icon background (Show Playlist menu) */
-window.background.csd > box.vertical > overlay-split-view > widget.background.end.osd > playlist > toolbarview.undershoot-bottom.undershoot-top > revealer.top-bar > windowhandle > box.vertical > box.vertical > headerbar > windowhandle > box > widget {
-  background-color: transparent;
-  background-image: none;
-}
-
-/* Celluloid: top-bar-loupe-icon (Show Playlist menu) */
-window.background.csd > box.vertical > overlay-split-view > widget.background.end.osd > playlist > toolbarview.undershoot-bottom.undershoot-top > revealer.top-bar > windowhandle > box.vertical > box.vertical > headerbar > windowhandle > box > widget > box.end.horizontal > button.image-button.toggle > image {
-  -gtk-icon-style: symbolic;
-  color: #535f79;
-  background-image: none;
-}
-
-/* Celluloid: floating-header */
-window.background.csd.fullscreen > box.vertical > overlay-split-view > widget > celluloid-video-area > toolbarview > revealer.top-bar > windowhandle > box.vertical > box.horizontal > headerbar.floating-header {
-  background-color: transparent;
-  border:none;
-}
-
-/* Celluloid: bottom-bar (control-box) */
-window.background.csd.fullscreen > box.vertical > overlay-split-view > widget > celluloid-video-area > toolbarview > revealer.bottom-bar > windowhandle > box.vertical > widget > clamp > box.control-box.large.osd.toolbar.undocked.vertical {
-  background-color: rgba(251, 252, 253, 0.87);
-}
-
-/* Celluloid: bottom-bar */
-window.background.csd.fullscreen > box.vertical > overlay-split-view > widget > celluloid-video-area > toolbarview > revealer.bottom-bar {
-  background-color: transparent;
-  box-shadow: none;
 }
 
 

@@ -15,7 +15,9 @@ The theme has been specifically adapted for Cinnamon and XFCE desktop environmen
 
 ## Installation:
 
-Just copy the Whitesur theme to the Cinnamon themes directory: /usr/share/themes. If you copy it to ~/.themes, some applications that require superuser password will be displayed incorrectly, and the styles of this theme will not be applied to them.
+Just copy the WhiteSur theme to the Cinnamon themes directory: /usr/share/themes.
+
+If you copy it to ~/.themes, some applications that require administrator privileges may not display correctly, because the theme will not be applied to them.
 
 ## Fix for libadwaita
 
