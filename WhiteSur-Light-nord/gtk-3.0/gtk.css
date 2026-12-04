@@ -7741,7 +7741,7 @@ window.csd > box.vertical > box.vertical > toolbar.horizontal > toolitem > box.h
 window.solid-csd > box.vertical > box.vertical > toolbar.horizontal > toolitem > .linked > button:hover,
 window.solid-csd > box.vertical > box.vertical > toolbar.horizontal > toolitem > box.horizontal > button:hover, .sidebar-paned .inline-toolbar.horizontal.sidebar-toolbar button.image-button:hover {
   background-image: none;
-  color: #090a0c;
+  color: #535f79;
   background-color: rgba(87, 100, 127, 0.05);
   border-color: rgba(0, 0, 0, 0.12);
 }
@@ -7756,7 +7756,7 @@ window.csd > box.vertical > box.vertical > toolbar.horizontal > toolitem > box.h
 window.solid-csd > box.vertical > box.vertical > toolbar.horizontal > toolitem > .linked > button:checked,
 window.solid-csd > box.vertical > box.vertical > toolbar.horizontal > toolitem > box.horizontal > button:checked, .sidebar-paned .inline-toolbar.horizontal.sidebar-toolbar button.image-button:checked, window.background > box.vertical > toolbar.horizontal.primary-toolbar > toolitem > button.popup.raised.toggle:checked {
   background-image: none;
-  color: #090a0c;
+  color: #535f79;
   background-color: rgba(87, 100, 127, 0.12);
   border-color: rgba(0, 0, 0, 0.12);
 }
