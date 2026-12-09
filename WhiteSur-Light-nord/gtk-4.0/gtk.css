@@ -462,7 +462,7 @@ popover.touch-selection > contents, popover.magnifier > arrow,
 popover.magnifier > contents, .osd {
   color: #2b303b;
   border: none;
-  background-color: rgba(251, 252, 253, 0.87);
+  background-color: rgba(251, 252, 253, 0.8);
   /*background-color: rgba(255, 255, 255, 0.93);*/
   background-clip: padding-box;
   border-radius: 6px;
@@ -2662,7 +2662,7 @@ combobox .linked:not(.vertical) > entry + button.combo:active arrow, .linked:not
   padding: 6px;
   border: none;
   border-radius: 10px;
-  background-color: rgba(251, 252, 253, 0.87);
+  background-color: rgba(251, 252, 253, 0.8);
   /*background-color: rgba(255, 255, 255, 0.93);*/
   box-shadow: 0 2px 3px 0 rgba(0, 0, 0, 0.2), 0 3px 5px 0 rgba(0, 0, 0, 0.15);
 }
@@ -9660,7 +9660,7 @@ toolbarview > .bottom-bar actionbar > revealer > box {
 toolbarview > .top-bar .toolbar,
 toolbarview > .bottom-bar .toolbar {
   box-shadow: inset 0 1px rgba(0, 0, 0, 0.12);
-  background-color: rgba(251, 252, 253, 0.87);
+  background-color: rgba(251, 252, 253, 0.8);
   /*background-color: mix(black,#f3f4f6,0.95);*/
   color: #2b303b;
 }
