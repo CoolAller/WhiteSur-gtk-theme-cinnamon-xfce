@@ -878,30 +878,189 @@ window.background > grid.horizontal > toolbar.vertical > toolbutton > button.fla
   padding: 4px; 
 }
 
-window.background.csd.unified > deck > grid > paned > .sidebar actionbar button, .nemo-window.background .toolbar > button, .raven .raven-header:not(.top) button.image-button, .budgie-panel.background button.flat.launcher, .budgie-popover.background button.budgie-menu-launcher, .budgie-popover.background > frame > box.vertical > box.vertical > box.horizontal > button.image-button.toggle, .budgie-popover.background.budgie-menu list.left-overlay-menu > row.activatable button.menuitem, GimpSpinScale > button, grid#CanvasGrid > button:not(.flat), .geary-main-window leaflet > leaflet > box.vertical > revealer > components-conversation-actions button, tabbox > tab button, notebook > header button.image-button, .background toolbar box:not(.linked) > button, .inline-toolbar toolbutton > button {
-  border: none;
+window.background.csd.unified > deck > grid > paned > .sidebar actionbar button,
+window.background.csd.unified > deck > grid > paned > .sidebar actionbar button:focus,
+.nemo-window.background .toolbar > button,
+.nemo-window.background .toolbar > button:focus,
+.raven .raven-header:not(.top) button.image-button,
+.raven .raven-header:not(.top) button.image-button:focus,
+.budgie-panel.background button.flat.launcher,
+.budgie-panel.background button.flat.launcher:focus,
+.budgie-popover.background button.budgie-menu-launcher,
+.budgie-popover.background button.budgie-menu-launcher:focus,
+.budgie-popover.background > frame > box.vertical > box.vertical > box.horizontal > button.image-button.toggle,
+.budgie-popover.background > frame > box.vertical > box.vertical > box.horizontal > button.image-button.toggle:focus,
+.budgie-popover.background.budgie-menu list.left-overlay-menu > row.activatable button.menuitem,
+.budgie-popover.background.budgie-menu list.left-overlay-menu > row.activatable button.menuitem:focus,
+GimpSpinScale > button,
+GimpSpinScale > button:focus,
+grid#CanvasGrid > button:not(.flat),
+grid#CanvasGrid > button:focus:not(.flat),
+.geary-main-window leaflet > leaflet > box.vertical > revealer > components-conversation-actions button,
+.geary-main-window leaflet > leaflet > box.vertical > revealer > components-conversation-actions button:focus,
+tabbox > tab button, notebook > header button.image-button,
+tabbox > tab button, notebook > header button.image-button:focus,
+.background toolbar box:not(.linked) > button,
+.background toolbar box:not(.linked) > button:focus,
+.inline-toolbar toolbutton > button,
+.inline-toolbar toolbutton > button:focus {
+  color: #090a0c;
   background-color: transparent;
+  border: none;
   box-shadow: none;
   background-clip: border-box;
 }
 
-window.background.csd.unified > deck > grid > paned > .sidebar actionbar button:hover, .nemo-window.background .toolbar > button:hover, .raven .raven-header:not(.top) button.image-button:hover, .budgie-panel.background button.flat.launcher:hover, .budgie-popover.background button.budgie-menu-launcher:hover, .budgie-popover.background > frame > box.vertical > box.vertical > box.horizontal > button.image-button.toggle:hover, .budgie-popover.background.budgie-menu list.left-overlay-menu > row.activatable button.menuitem:hover, GimpSpinScale > button:hover, grid#CanvasGrid > button:hover:not(.flat), .geary-main-window leaflet > leaflet > box.vertical > revealer > components-conversation-actions button:hover, tabbox > tab button:hover, notebook > header button.image-button:hover, .background toolbar box:not(.linked) > button:hover, .inline-toolbar toolbutton > button:hover {
+window.background.csd.unified > deck > grid > paned > .sidebar actionbar button:hover,
+window.background.csd.unified > deck > grid > paned > .sidebar actionbar button:focus:hover,
+.nemo-window.background .toolbar > button:hover,
+.nemo-window.background .toolbar > button:focus:hover,
+.raven .raven-header:not(.top) button.image-button:hover,
+.raven .raven-header:not(.top) button.image-button:focus:hover,
+.budgie-panel.background button.flat.launcher:hover,
+.budgie-panel.background button.flat.launcher:focus:hover,
+.budgie-popover.background button.budgie-menu-launcher:hover,
+.budgie-popover.background button.budgie-menu-launcher:focus:hover,
+.budgie-popover.background > frame > box.vertical > box.vertical > box.horizontal > button.image-button.toggle:hover,
+.budgie-popover.background > frame > box.vertical > box.vertical > box.horizontal > button.image-button.toggle:focus:hover,
+.budgie-popover.background.budgie-menu list.left-overlay-menu > row.activatable button.menuitem:hover,
+.budgie-popover.background.budgie-menu list.left-overlay-menu > row.activatable button.menuitem:focus:hover,
+GimpSpinScale > button:hover,
+GimpSpinScale > button:focus:hover,
+grid#CanvasGrid > button:hover:not(.flat),
+grid#CanvasGrid > button:focus:hover:not(.flat),
+.geary-main-window leaflet > leaflet > box.vertical > revealer > components-conversation-actions button:hover,
+.geary-main-window leaflet > leaflet > box.vertical > revealer > components-conversation-actions button:focus:hover,
+tabbox > tab button:hover,
+tabbox > tab button:focus:hover,
+notebook > header button.image-button:hover,
+notebook > header button.image-button:focus:hover,
+.background toolbar box:not(.linked) > button:hover,
+.background toolbar box:not(.linked) > button:focus:hover,
+.inline-toolbar toolbutton > button:hover,
+.inline-toolbar toolbutton > button:focus:hover {
   color: #090a0c;
   background-color: rgba(87, 100, 127, 0.1);
   background-image: none;
   box-shadow: none;
 }
 
-window.background.csd.unified > deck > grid > paned > .sidebar actionbar button:active, .nemo-window.background .toolbar > button:active, .raven .raven-header:not(.top) button.image-button:active, .budgie-panel.background button.flat.launcher:active, .budgie-popover.background button.budgie-menu-launcher:active, .budgie-popover.background > frame > box.vertical > box.vertical > box.horizontal > button.image-button.toggle:active, .budgie-popover.background.budgie-menu list.left-overlay-menu > row.activatable button.menuitem:active, GimpSpinScale > button:active, grid#CanvasGrid > button:active:not(.flat), .geary-main-window leaflet > leaflet > box.vertical > revealer > components-conversation-actions button:active, tabbox > tab button:active, notebook > header button.image-button:active, .background toolbar box:not(.linked) > button:active, .inline-toolbar toolbutton > button:active {
-  background-image: none;
+window.background.csd.unified > deck > grid > paned > .sidebar actionbar button:active,
+window.background.csd.unified > deck > grid > paned > .sidebar actionbar button:focus:active,
+window.background.csd.unified > deck > grid > paned > .sidebar actionbar button:hover:active,
+window.background.csd.unified > deck > grid > paned > .sidebar actionbar button:focus:hover:active,
+.nemo-window.background .toolbar > button:active,
+.nemo-window.background .toolbar > button:focus:active,
+.nemo-window.background .toolbar > button:hover:active,
+.nemo-window.background .toolbar > button:focus:hover:active,
+.raven .raven-header:not(.top) button.image-button:active,
+.raven .raven-header:not(.top) button.image-button:focus:active,
+.raven .raven-header:not(.top) button.image-button:hover:active,
+.raven .raven-header:not(.top) button.image-button:focus:hover:active,
+.budgie-panel.background button.flat.launcher:active,
+.budgie-panel.background button.flat.launcher:focus:active,
+.budgie-panel.background button.flat.launcher:hover:active,
+.budgie-panel.background button.flat.launcher:focus:hover:active,
+.budgie-popover.background button.budgie-menu-launcher:active,
+.budgie-popover.background button.budgie-menu-launcher:focus:active,
+.budgie-popover.background button.budgie-menu-launcher:hover:active,
+.budgie-popover.background button.budgie-menu-launcher:focus:hover:active,
+.budgie-popover.background > frame > box.vertical > box.vertical > box.horizontal > button.image-button.toggle:active,
+.budgie-popover.background > frame > box.vertical > box.vertical > box.horizontal > button.image-button.toggle:focus:active,
+.budgie-popover.background > frame > box.vertical > box.vertical > box.horizontal > button.image-button.toggle:hover:active,
+.budgie-popover.background > frame > box.vertical > box.vertical > box.horizontal > button.image-button.toggle:focus:hover:active,
+.budgie-popover.background.budgie-menu list.left-overlay-menu > row.activatable button.menuitem:active,
+.budgie-popover.background.budgie-menu list.left-overlay-menu > row.activatable button.menuitem:focus:active,
+.budgie-popover.background.budgie-menu list.left-overlay-menu > row.activatable button.menuitem:hover:active,
+.budgie-popover.background.budgie-menu list.left-overlay-menu > row.activatable button.menuitem:focus:hover:active,
+GimpSpinScale > button:active,
+GimpSpinScale > button:focus:active,
+GimpSpinScale > button:hover:active,
+GimpSpinScale > button:focus:hover:active,
+grid#CanvasGrid > button:active:not(.flat),
+grid#CanvasGrid > button:focus:active:not(.flat),
+grid#CanvasGrid > button:hover:active:not(.flat),
+grid#CanvasGrid > button:focus:hover:active:not(.flat),
+.geary-main-window leaflet > leaflet > box.vertical > revealer > components-conversation-actions button:active,
+.geary-main-window leaflet > leaflet > box.vertical > revealer > components-conversation-actions button:focus:active,
+.geary-main-window leaflet > leaflet > box.vertical > revealer > components-conversation-actions button:hover:active,
+.geary-main-window leaflet > leaflet > box.vertical > revealer > components-conversation-actions button:focus:hover:active,
+tabbox > tab button:active,
+tabbox > tab button:focus:active,
+tabbox > tab button:hover:active,
+tabbox > tab button:focus:hover:active,
+notebook > header button.image-button:active,
+notebook > header button.image-button:focus:active,
+notebook > header button.image-button:hover:active,
+notebook > header button.image-button:focus:hover:active,
+.background toolbar box:not(.linked) > button:active,
+.background toolbar box:not(.linked) > button:focus:active,
+.background toolbar box:not(.linked) > button:hover:active,
+.background toolbar box:not(.linked) > button:focus:hover:active,
+.inline-toolbar toolbutton > button:active,
+.inline-toolbar toolbutton > button:focus:active,
+.inline-toolbar toolbutton > button:hover:active,
+.inline-toolbar toolbutton > button:focus:hover:active {
   color: #090a0c;
   background-color: rgba(87, 100, 127, 0.25);
+  background-image: none;
 }
 
-window.background.csd.unified > deck > grid > paned > .sidebar actionbar button:checked, .nemo-window.background .toolbar > button:checked, .raven .raven-header:not(.top) button.image-button:checked, .budgie-panel.background button.flat.launcher:checked, .budgie-popover.background button.budgie-menu-launcher:checked, .budgie-popover.background > frame > box.vertical > box.vertical > box.horizontal > button.image-button.toggle:checked, .budgie-popover.background.budgie-menu list.left-overlay-menu > row.activatable button.menuitem:checked, GimpSpinScale > button:checked, grid#CanvasGrid > button:checked:not(.flat), .geary-main-window leaflet > leaflet > box.vertical > revealer > components-conversation-actions button:checked, tabbox > tab button:checked, notebook > header button.image-button:checked, .background toolbar box:not(.linked) > button:checked, .inline-toolbar toolbutton > button:checked {
-  background-image: none;
+window.background.csd.unified > deck > grid > paned > .sidebar actionbar button:checked,
+window.background.csd.unified > deck > grid > paned > .sidebar actionbar button:hover:checked,
+window.background.csd.unified > deck > grid > paned > .sidebar actionbar button:focus:hover:checked,
+window.background.csd.unified > deck > grid > paned > .sidebar actionbar button:focus:checked,
+.nemo-window.background .toolbar > button:checked,
+.nemo-window.background .toolbar > button:hover:checked,
+.nemo-window.background .toolbar > button:focus:hover:checked,
+.nemo-window.background .toolbar > button:focus:checked,
+.raven .raven-header:not(.top) button.image-button:checked,
+.raven .raven-header:not(.top) button.image-button:hover:checked,
+.raven .raven-header:not(.top) button.image-button:focus:hover:checked,
+.raven .raven-header:not(.top) button.image-button:focus:checked,
+.budgie-panel.background button.flat.launcher:checked,
+.budgie-panel.background button.flat.launcher:hover:checked,
+.budgie-panel.background button.flat.launcher:focus:hover:checked,
+.budgie-panel.background button.flat.launcher:focus:checked,
+.budgie-popover.background button.budgie-menu-launcher:checked,
+.budgie-popover.background button.budgie-menu-launcher:hover:checked,
+.budgie-popover.background button.budgie-menu-launcher:focus:hover:checked,
+.budgie-popover.background button.budgie-menu-launcher:focus:checked,
+.budgie-popover.background > frame > box.vertical > box.vertical > box.horizontal > button.image-button.toggle:checked,
+.budgie-popover.background > frame > box.vertical > box.vertical > box.horizontal > button.image-button.toggle:hover:checked,
+.budgie-popover.background > frame > box.vertical > box.vertical > box.horizontal > button.image-button.toggle:focus:hover:checked,
+.budgie-popover.background > frame > box.vertical > box.vertical > box.horizontal > button.image-button.toggle:focus:checked,
+.budgie-popover.background.budgie-menu list.left-overlay-menu > row.activatable button.menuitem:checked,
+.budgie-popover.background.budgie-menu list.left-overlay-menu > row.activatable button.menuitem:hover:checked,
+.budgie-popover.background.budgie-menu list.left-overlay-menu > row.activatable button.menuitem:focus:hover:checked,
+.budgie-popover.background.budgie-menu list.left-overlay-menu > row.activatable button.menuitem:focus:checked,
+GimpSpinScale > button:checked, grid#CanvasGrid > button:checked:not(.flat),
+GimpSpinScale > button:checked, grid#CanvasGrid > button:hover:checked:not(.flat),
+GimpSpinScale > button:checked, grid#CanvasGrid > button:focus:hover:checked:not(.flat),
+GimpSpinScale > button:checked, grid#CanvasGrid > button:focus:checked:not(.flat),
+.geary-main-window leaflet > leaflet > box.vertical > revealer > components-conversation-actions button:checked,
+.geary-main-window leaflet > leaflet > box.vertical > revealer > components-conversation-actions button:hover:checked,
+.geary-main-window leaflet > leaflet > box.vertical > revealer > components-conversation-actions button:focus:hover:checked,
+.geary-main-window leaflet > leaflet > box.vertical > revealer > components-conversation-actions button:focus:checked,
+tabbox > tab button:checked,
+tabbox > tab button:hover:checked,
+tabbox > tab button:focus:hover:checked,
+tabbox > tab button:focus:checked,
+notebook > header button.image-button:checked,
+notebook > header button.image-button:hover:checked,
+notebook > header button.image-button:focus:hover:checked,
+notebook > header button.image-button:focus:checked,
+.background toolbar box:not(.linked) > button:checked,
+.background toolbar box:not(.linked) > button:hover:checked,
+.background toolbar box:not(.linked) > button:focus:hover:checked,
+.background toolbar box:not(.linked) > button:focus:checked,
+.inline-toolbar toolbutton > button:checked,
+.inline-toolbar toolbutton > button:hover:checked,
+.inline-toolbar toolbutton > button:focus:hover:checked,
+.inline-toolbar toolbutton > button:focus:checked {
   color: #090a0c;
   background-color: rgba(87, 100, 127, 0.15);
+  background-image: none;
 }
 
 window.background.csd.unified > deck > grid > paned > .sidebar actionbar button:disabled, .nemo-window.background .toolbar > button:disabled, .raven .raven-header:not(.top) button.image-button:disabled, .budgie-panel.background button.flat.launcher:disabled, .budgie-popover.background button.budgie-menu-launcher:disabled, .budgie-popover.background > frame > box.vertical > box.vertical > box.horizontal > button.image-button.toggle:disabled, .budgie-popover.background.budgie-menu list.left-overlay-menu > row.activatable button.menuitem:disabled, GimpSpinScale > button:disabled, grid#CanvasGrid > button:disabled:not(.flat), .geary-main-window leaflet > leaflet > box.vertical > revealer > components-conversation-actions button:disabled, tabbox > tab button:disabled, notebook > header button.image-button:disabled, .background toolbar box:not(.linked) > button:disabled, .inline-toolbar toolbutton > button:disabled {

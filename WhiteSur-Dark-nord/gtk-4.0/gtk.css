@@ -867,40 +867,115 @@ stacksidebar row.needs-attention > label:dir(rtl), stackswitcher > button.needs-
   background-position: left 3px, left 2px;
 }
 
-tabbar tabbox > tab button.tab-close-button, panelstatusbar > menubutton > button,
-panelstatusbar > paneltogglebutton button, datechooser button.circular.day, .scale-popup button, .toolbar > button, splitbutton.suggested-action > button, splitbutton.suggested-action > menubutton > button, splitbutton.destructive-action > button, splitbutton.destructive-action > menubutton > button, splitbutton.opaque > button, splitbutton.opaque > menubutton > button, splitbutton.flat > button,
-splitbutton.flat > menubutton > button, menubutton.suggested-action > button, menubutton.destructive-action > button, menubutton.opaque > button, menubutton.flat > button {
-  border: none;
+tabbar tabbox > tab button.tab-close-button,
+panelstatusbar > menubutton > button,
+panelstatusbar > paneltogglebutton button,
+datechooser button.circular.day,
+.scale-popup button,
+.toolbar > button,
+splitbutton.suggested-action > button,
+splitbutton.suggested-action > menubutton > button,
+splitbutton.destructive-action > button,
+splitbutton.destructive-action > menubutton > button,
+splitbutton.opaque > button,
+splitbutton.opaque > menubutton > button,
+splitbutton.flat > button,
+splitbutton.flat > menubutton > button,
+menubutton.suggested-action > button,
+menubutton.destructive-action > button,
+menubutton.opaque > button,
+menubutton.flat > button {
   background-color: transparent;
+  border: none;
   box-shadow: none;
   background-clip: padding-box;
 }
 
-tabbar tabbox > tab button.tab-close-button:hover, panelstatusbar > menubutton > button:hover,
-panelstatusbar > paneltogglebutton button:hover, datechooser button.circular.day:hover, .scale-popup button:hover, .toolbar > button:hover, splitbutton.suggested-action > button:hover, splitbutton.suggested-action > menubutton > button:hover, splitbutton.destructive-action > button:hover, splitbutton.destructive-action > menubutton > button:hover, splitbutton.opaque > button:hover, splitbutton.opaque > menubutton > button:hover, splitbutton.flat > button:hover,
-splitbutton.flat > menubutton > button:hover, menubutton.suggested-action > button:hover, menubutton.destructive-action > button:hover, menubutton.opaque > button:hover, menubutton.flat > button:hover {
+tabbar tabbox > tab button.tab-close-button:hover,
+panelstatusbar > menubutton > button:hover,
+panelstatusbar > paneltogglebutton button:hover,
+datechooser button.circular.day:hover,
+.scale-popup button:hover,
+.toolbar > button:hover,
+splitbutton.suggested-action > button:hover,
+splitbutton.suggested-action > menubutton > button:hover,
+splitbutton.destructive-action > button:hover,
+splitbutton.destructive-action > menubutton > button:hover,
+splitbutton.opaque > button:hover,
+splitbutton.opaque > menubutton > button:hover,
+splitbutton.flat > button:hover,
+splitbutton.flat > menubutton > button:hover,
+menubutton.suggested-action > button:hover,
+menubutton.destructive-action > button:hover,
+menubutton.opaque > button:hover,
+menubutton.flat > button:hover {
   background-color: alpha(currentColor,0.15);
   background-image: none;
   box-shadow: none;
 }
 
-tabbar tabbox > tab button.tab-close-button:active, panelstatusbar > menubutton > button:active,
-panelstatusbar > paneltogglebutton button:active, datechooser button.circular.day:active, .scale-popup button:active, .toolbar > button:active, splitbutton.suggested-action > button:active, splitbutton.suggested-action > menubutton > button:active, splitbutton.destructive-action > button:active, splitbutton.destructive-action > menubutton > button:active, splitbutton.opaque > button:active, splitbutton.opaque > menubutton > button:active, splitbutton.flat > button:active,
-splitbutton.flat > menubutton > button:active, menubutton.suggested-action > button:active, menubutton.destructive-action > button:active, menubutton.opaque > button:active, menubutton.flat > button:active {
-  background-image: none;
+tabbar tabbox > tab button.tab-close-button:active,
+panelstatusbar > menubutton > button:active,
+panelstatusbar > paneltogglebutton button:active,
+datechooser button.circular.day:active,
+.scale-popup button:active,
+.toolbar > button:active,
+splitbutton.suggested-action > button:active,
+splitbutton.suggested-action > menubutton > button:active,
+splitbutton.destructive-action > button:active,
+splitbutton.destructive-action > menubutton > button:active,
+splitbutton.opaque > button:active,
+splitbutton.opaque > menubutton > button:active,
+splitbutton.flat > button:active,
+splitbutton.flat > menubutton > button:active,
+menubutton.suggested-action > button:active,
+menubutton.destructive-action > button:active,
+menubutton.opaque > button:active,
+menubutton.flat > button:active {
   color: #d9dce3;
   background-color: alpha(currentColor,0.25);
+  background-image: none;
 }
 
-tabbar tabbox > tab button.tab-close-button:checked, panelstatusbar > menubutton > button:checked,
-panelstatusbar > paneltogglebutton button:checked, datechooser button.circular.day:checked, .scale-popup button:checked, .toolbar > button:checked, splitbutton.suggested-action > button:checked, splitbutton.suggested-action > menubutton > button:checked, splitbutton.destructive-action > button:checked, splitbutton.destructive-action > menubutton > button:checked, splitbutton.opaque > button:checked, splitbutton.opaque > menubutton > button:checked, splitbutton.flat > button:checked,
-splitbutton.flat > menubutton > button:checked, menubutton.suggested-action > button:checked, menubutton.destructive-action > button:checked, menubutton.opaque > button:checked, menubutton.flat > button:checked,
-button.flat:checked, tabbar tabbox > tab button.tab-close-button:selected, panelstatusbar > menubutton > button:selected,
-panelstatusbar > paneltogglebutton button:selected, datechooser button.circular.day:selected, .scale-popup button:selected, .toolbar > button:selected, splitbutton.suggested-action > button:selected, splitbutton.suggested-action > menubutton > button:selected, splitbutton.destructive-action > button:selected, splitbutton.destructive-action > menubutton > button:selected, splitbutton.opaque > button:selected, splitbutton.opaque > menubutton > button:selected, splitbutton.flat > button:selected,
-splitbutton.flat > menubutton > button:selected, menubutton.suggested-action > button:selected, menubutton.destructive-action > button:selected, menubutton.opaque > button:selected, menubutton.flat > button:selected {
-  background-image: none;
+tabbar tabbox > tab button.tab-close-button:checked,
+panelstatusbar > menubutton > button:checked,
+panelstatusbar > paneltogglebutton button:checked,
+datechooser button.circular.day:checked,
+.scale-popup button:checked,
+.toolbar > button:checked,
+splitbutton.suggested-action > button:checked,
+splitbutton.suggested-action > menubutton > button:checked,
+splitbutton.destructive-action > button:checked,
+splitbutton.destructive-action > menubutton > button:checked,
+splitbutton.opaque > button:checked,
+splitbutton.opaque > menubutton > button:checked,
+splitbutton.flat > button:checked,
+splitbutton.flat > menubutton > button:checked,
+menubutton.suggested-action > button:checked,
+menubutton.destructive-action > button:checked,
+menubutton.opaque > button:checked,
+menubutton.flat > button:checked,
+tabbar tabbox > tab button.tab-close-button:selected,
+panelstatusbar > menubutton > button:selected,
+panelstatusbar > paneltogglebutton button:selected,
+datechooser button.circular.day:selected,
+.scale-popup button:selected,
+.toolbar > button:selected,
+splitbutton.suggested-action > button:selected,
+splitbutton.suggested-action > menubutton > button:selected,
+splitbutton.destructive-action > button:selected,
+splitbutton.destructive-action > menubutton > button:selected,
+splitbutton.opaque > button:selected,
+splitbutton.opaque > menubutton > button:selected,
+splitbutton.flat > button:selected,
+splitbutton.flat > menubutton > button:selected,
+menubutton.suggested-action > button:selected,
+menubutton.destructive-action > button:selected,
+menubutton.opaque > button:selected,
+menubutton.flat > button:selected {
   color: #d9dce3;
   background-color: alpha(currentColor,0.35);
+  background-image: none;
 }
 
 tabbar tabbox > tab button.tab-close-button:disabled, panelstatusbar > menubutton > button:disabled,
