@@ -9672,7 +9672,13 @@ toolbarview > .bottom-bar:backdrop {
 }
 
 toolbarview windowhandle .floating-header,
-toolbarview windowhandle headerbar {
+toolbarview windowhandle .floating-header:backdrop,
+.maximized toolbarview windowhandle .floating-header:backdrop,
+.maximized toolbarview windowhandle .floating-header,
+toolbarview windowhandle headerbar,
+toolbarview windowhandle headerbar:backdrop,
+.maximized toolbarview windowhandle headerbar:backdrop,
+.maximized toolbarview windowhandle headerbar {
   background-color: transparent;
   background-image: none;
   border: none;
