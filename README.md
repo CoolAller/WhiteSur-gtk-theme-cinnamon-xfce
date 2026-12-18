@@ -76,6 +76,14 @@ To install Whitesur Icon Theme for Cinnamon, run in the terminal:  `./install.sh
 
 For the Whisker Menu (XFCE) to display correctly, open the Whisker Menu settings and enable Background opacity.
 
+I recommend using [Plank Reloaded](https://github.com/zquestz/plank-reloaded) dock. It’s an improved version of the original Plank dock that allows you to adjust the Gap Size (the distance from the bottom edge of the screen) and add separators between dock icons, just like in macOS.
+
+To install a theme for the Plank dock, copy the contents of the Plank themes directory into ~/.local/share/plank/themes.
+
+Then, in Plank settings, go to Settings → Appearance → Theme and select White Sur Light or White Sur Dark.
+
+Adjust the dock's distance from the bottom edge of the screen using Gap Size.
+
 ## Links to original theme for Gnome-based desktops
 [WhiteSur-icon-theme](https://github.com/vinceliuice/WhiteSur-icon-theme)
 <br>
