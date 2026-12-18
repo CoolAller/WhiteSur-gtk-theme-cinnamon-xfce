@@ -2,9 +2,9 @@
 
 [PlankTheme]
 #The roundness of the top corners.
-TopRoundness=23
+TopRoundness=15
 #The roundness of the bottom corners.
-BottomRoundness=23
+BottomRoundness=15
 #The thickness (in pixels) of lines drawn.
 LineWidth=0
 #The color (RGBA) of the outer stroke.

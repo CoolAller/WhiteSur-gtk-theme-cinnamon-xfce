@@ -1319,7 +1319,7 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
   margin-from-right-edge-of-screen: 20px;
   width: 34em;
   color: #535f79;
-  background-color: rgba(251, 252, 253, 0.94);
+  background-color: rgba(251, 252, 253, 0.9);
   box-shadow: 0 5px 12px rgba(0, 0, 0, 0.25);
 }
 
@@ -2830,7 +2830,7 @@ StScrollBar StButton#vhandle:active, StScrollBar StButton#hhandle:active {
 
 .applet-cornerbar {
   border: 1px solid rgba(0, 0, 0, 0.12);
-  background-color: rgba(157, 168, 190, 0.195);
+  background-color: rgba(255, 255, 255, 0.2);
 }
 
 .applet-cornerbar-box {

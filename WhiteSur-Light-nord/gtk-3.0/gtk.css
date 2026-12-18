@@ -1235,7 +1235,7 @@ button.flat.image-button.text-button {
 
 button.image-button,
 button.flat {
-  color: #57647f;
+  color: #2b303b;
   background-color: transparent;
   border: none;
   box-shadow: none;  
@@ -1244,31 +1244,31 @@ button.flat {
 
 button.image-button:hover,
 button.flat:hover {
-  color: #535f79;
+  color: #232730;
   background-color: rgba(87, 100, 127, 0.1);
 }
 
 button.image-button:focus,
 button.flat:focus {
-  color: #57647f;
+  color: #2b303b;
   background-color: transparent;
 }
 
 button.image-button:focus:hover,
 button.flat:focus:hover {
-  color: #535f79;
+  color: #232730;
   background-color: rgba(87, 100, 127, 0.1);
 }
 
 button.image-button:hover:active, button.image-button:focus:hover:active, button.image-button:focus:active, button.image-button:active,
 button.flat:hover:active, button.flat:focus:hover:active, button.flat:focus:active, button.flat:active {
-  color: #535f79;
+  color: #232730;
   background-color: rgba(87, 100, 127, 0.20);
 }
 
 button.image-button:hover:checked, button.image-button:focus:hover:checked, button.image-button:focus:checked, button.image-button:checked,
 button.flat:hover:checked, button.flat:focus:hover:checked, button.flat:focus:checked, button.flat:checked {
-  color: #535f79;
+  color: #232730;
   background-color: rgba(87, 100, 127, 0.15);
 }
 
@@ -1282,6 +1282,58 @@ button.image-button:disabled,
 button.flat:disabled {
   color: rgba(30, 34, 42, 0.45);
   background-color: transparent;
+}
+
+.linked > button.image-button, .linked > button.image-button:focus {
+  transition: all 100ms cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  border: 1px solid;
+  color: #1e222a;
+  border-color: rgba(0, 0, 0, 0.12);
+  background-color: #fbfcfd;
+  box-shadow: 0 1px 1px 0 rgba(0, 0, 0, 0.03), 0 1px 2px 0 rgba(0, 0, 0, 0.01);
+}
+
+.linked > button.image-button:hover, .linked > button.image-button:focus:hover {
+  color: #090a0c;
+  border-color: rgba(0, 0, 0, 0.12);
+  background-color: #f1f4f8;
+  box-shadow: none;
+  -gtk-icon-effect: highlight;
+}
+
+.linked > button.image-button:active, .linked > button.image-button:focus:active, .linked > button.image-button:focus:hover:active, .linked > button.image-button:checked, .linked > button.image-button:focus:checked, .linked > button.image-button:focus:hover:checked {
+  color: #ffffff;
+  background-color: #5271ad;
+  border-color: #5271ad;
+  box-shadow: none;
+  background-clip: border-box;
+  transition-duration: 200ms;
+}
+
+.linked > button.image-button:active:not(:disabled) label:disabled, .linked > button.image-button:checked:not(:disabled) label:disabled {
+  color: inherit;
+  opacity: 0.6;
+}
+
+.linked > button.image-button:disabled {
+  border-color: rgba(0, 0, 0, 0.12);
+  background-color: rgba(251, 252, 253, 0.55);
+  box-shadow: none;
+}
+
+.linked > button.image-button:disabled label, .linked > button.image-button:disabled {
+  color: rgba(30, 34, 42, 0.45);
+}
+
+.linked > button.image-button:disabled:active, .linked > button.image-button:disabled:checked {
+  border-color: #5271ad;
+  background-color: rgba(82, 113, 173, 0.45);
+  box-shadow: none;
+  opacity: 0.6;
+}
+
+.linked > button.image-button:disabled:active label, .linked > button.image-button:disabled:active, .linked > button.image-button:disabled:checked label, .linked > button.image-button:disabled:checked {
+  color: rgba(255, 255, 255, 0.55);
 }
 
 button.close:active, button.close:checked, button.circular:active, button.circular:checked, button.circular.image-button:active, button.circular.image-button:checked, button.circular.flat:active, button.circular.flat:checked, button.image-button.close:active, button.image-button.close:checked {
@@ -7892,6 +7944,26 @@ gf-candidate-box:hover, gf-candidate-box:selected {
   color: #ffffff;
   background-color: #5271ad;
   border-radius: 2px;
+}
+
+window.background > box.vertical > toolbar.primary-toolbar > toolitem > box.horizontal:not(.linked) > button.toggle,
+window.background > box.vertical > toolbar.primary-toolbar > toolitem > box.horizontal:not(.linked) > button.toggle:focus,
+window.background > box.vertical > toolbar.primary-toolbar > toolitem > .linked > button:not(.toggle):not(.raised):not(.flat),
+window.background > box.vertical > toolbar.primary-toolbar > toolitem > .linked > button:not(.toggle):not(.raised):not(.flat):focus,
+window.background > box.vertical > toolbar.primary-toolbar > toolitem > .linked > button.image-button.raised, window.csd > box.vertical > box.vertical > toolbar.horizontal > toolitem > .linked > button,
+window.background > box.vertical > toolbar.primary-toolbar > toolitem > .linked > button.image-button.raised, window.csd > box.vertical > box.vertical > toolbar.horizontal > toolitem > .linked > button:focus,
+window.csd > box.vertical > box.vertical > toolbar.horizontal > toolitem > box.horizontal > button,
+window.csd > box.vertical > box.vertical > toolbar.horizontal > toolitem > box.horizontal > button:focus,
+window.solid-csd > box.vertical > box.vertical > toolbar.horizontal > toolitem > .linked > button,
+window.solid-csd > box.vertical > box.vertical > toolbar.horizontal > toolitem > .linked > button:focus,
+window.solid-csd > box.vertical > box.vertical > toolbar.horizontal > toolitem > box.horizontal > button,
+window.solid-csd > box.vertical > box.vertical > toolbar.horizontal > toolitem > box.horizontal > button:focus,
+.sidebar-paned .inline-toolbar.horizontal.sidebar-toolbar button.image-button,
+.sidebar-paned .inline-toolbar.horizontal.sidebar-toolbar button.image-button:focus {
+  color: #535f79;
+  background-color: #fbfcfd;
+  background-image: none;
+  border-color: rgba(0, 0, 0, 0.12);
 }
 
 window.background > box.vertical > toolbar.primary-toolbar > toolitem > box.horizontal:not(.linked) > button.toggle:hover,
